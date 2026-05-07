@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QEditor.Core/QEditor.Core.csproj" />
+  <Project Path="QEditor.Test/QEditor.Test.csproj" />
+</Solution>

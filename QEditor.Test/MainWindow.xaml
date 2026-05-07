@@ -1,0 +1,32 @@
+﻿<Window x:Class="QEditor.Test.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QEditor.Test"
+        xmlns:qe="clr-namespace:QEditor.Core;assembly=QEditor.Core"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <DockPanel>
+        <ToolBar DockPanel.Dock="Top">
+
+            <Button Content="格式化" Click="Format_Click"/>
+            <Button Content="压缩" Click="Minify_Click"/>
+            <Button Content="转义" Click="Escape_Click"/>
+            <Button Content="反转义" Click="Unescape_Click"/>
+            <Button Content="去注释" Click="RemoveComment_Click"/>
+
+        </ToolBar>
+        <qe:QEditor x:Name="editor">
+            <qe:QEditor.Configuration>
+                <qe:QEditorConfiguration
+                    Theme="vs-dark"
+                    FontSize="20"
+                    />
+
+            </qe:QEditor.Configuration>
+
+
+        </qe:QEditor>
+    </DockPanel>
+</Window>
