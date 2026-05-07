@@ -194,7 +194,7 @@ namespace QEditor.Core
 
 
 
-        public async Task LoadContentAsync(string text, string language, string filename)
+        public async Task LoadContentAsync(string text)
         {
             var jsonText = JsonSerializer.Serialize(text);
             var jsCode = $"qEditor.setContent({jsonText});";

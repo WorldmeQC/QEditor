@@ -55,7 +55,7 @@ onMounted(() => {
         editor.updateOptions(config)
       },
 
-      getContext: () => {
+      getContent: () => {
         return editor.getValue()
       },
 
