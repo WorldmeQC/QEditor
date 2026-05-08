@@ -29,9 +29,9 @@ namespace QEditor.Test
         {
             var a = editor.GetMarkers().Result;
         }
-        private void Escape_Click(object sender, RoutedEventArgs e)
+        private async void Escape_Click(object sender, RoutedEventArgs e)
         {
-            editor.FormatContentAsync();
+            var text = await editor.GetContentAsync();
         }
         private void Unescape_Click(object sender, RoutedEventArgs e)
         {
